@@ -1,0 +1,87 @@
+body{
+    background-color: bisque;
+}
+
+
+
+#text{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 30%;
+    position: absolute;
+    left: 12.5cm;
+    background-color: darkseagreen;
+    border:  5px solid;
+    border-radius: 1cm;
+  
+}
+#button{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    left: 7cm;
+    top: 5.5cm;
+    border-radius: 3px;
+    
+    
+    padding-left: O.3cm;
+        
+}
+#one{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: burlywood;
+}
+
+#two{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: hotpink;
+
+}
+#three{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: gold;
+
+}
+#four{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: crimson;
+
+}
+#five{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: yellowgreen;
+
+}
+
+#six{
+    padding: 0.5cm;
+    font-size: larger;
+    border-radius: 0.4cm;
+    background-color: cadetblue;
+
+}
+
+
+
+#expresso{
+
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    /* diminuer la taille de l'image; */
+    height: 100%;
+    object-fit: cover;
+
+}
